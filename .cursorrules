@@ -1,0 +1,6 @@
+# Cursor Workshop — Calculator repo
+
+- Prefer small, learner-friendly changes; match existing patterns in `src/`.
+- Expression math must stay **safe**: extend `src/lib/evaluate.ts` instead of using `eval`.
+- The existential easter egg lives in `src/lib/cosmic.ts` (`checkForCosmicSignificance`); keep the name — it is part of the workshop scavenger hunt.
+- Workshop exercise 5 (square root) should add a button in `ButtonGrid.tsx`, handle it in `Calculator.tsx`, and implement `√` in `evaluate.ts` (parse unary sqrt or a dedicated token).
